@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Цветокор</string>
+    <string name="svc_desc">Рисует цветокор и фильтры поверх экрана и игр. Не читает содержимое экрана и не собирает данные.</string>
+</resources>
